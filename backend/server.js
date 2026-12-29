@@ -51,6 +51,9 @@ app.post("/to-do-list-data", (req, res) => {
 // GET API - Retrieve tasks
 
 app.get("/to-do-list-data", (req, res) => {
+  console.log(req.body);
+
+  const { task } = req.body;
   db.query("SELECT * FROM `to-do-list`", (err, data) => {
     if (err) {
       console.log("Error retrieving tasks:", err);
@@ -59,7 +62,7 @@ app.get("/to-do-list-data", (req, res) => {
 
     console.log("Tasks retrieved successfully");
 
-    res.status(200).json(data);
+    res.status(200).json(task);
   });
 });
 
