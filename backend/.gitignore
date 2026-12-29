@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# SSL certificate
+ca.pem
+
+# Logs
+*.log

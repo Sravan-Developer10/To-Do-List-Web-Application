@@ -1,0 +1,23 @@
+/** @format */
+
+:root {
+  --primary-key: rgb(255, 165, 0);
+  --secondary-key: rgb(135, 206, 235);
+  --third-key: rgb(76, 175, 80);
+  --fourth-key: rgb(255, 235, 59);
+  --red: rgb(255, 70, 90);
+  --grape-purple: rgb(128, 0, 128);
+  --rose-milk: rgb(255, 105, 180);
+  --ocean-blue: rgb(0, 119, 190);
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+.title-name {
+  color: rgba(234, 157, 13, 0.922);
+  background-color: green;
+  font-size: 25px;
+  padding: 10px;
+  margin: 20px 0 0 0;
+}
