@@ -13,7 +13,9 @@ function Input(): JSX.Element {
   // GET - Fetch existing tasks from MySQL
   async function getTasks() {
     try {
-      const response = await fetch("http://localhost:3000/to-do-list-data");
+      const response = await fetch(
+        "https://to-do-list-web-application-5ydz.onrender.com/to-do-list-data",
+      );
 
       if (!response.ok) {
         throw new Error("Failed to fetch tasks");
