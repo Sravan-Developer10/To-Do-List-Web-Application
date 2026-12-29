@@ -34,13 +34,16 @@ function Input(): JSX.Element {
     if (input.trim() === "") return;
 
     try {
-      const response = await fetch("http://localhost:3000/to-do-list-data", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
+      const response = await fetch(
+        "https://to-do-list-web-application-5ydz.onrender.com/to-do-list-data",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ task: input }),
         },
-        body: JSON.stringify({ task: input }),
-      });
+      );
 
       if (!response.ok) {
         throw new Error("Failed to insert task");
