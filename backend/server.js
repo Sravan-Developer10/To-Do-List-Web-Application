@@ -2,7 +2,7 @@
 
 const express = require("express");
 const cors = require("cors");
-const mysql = require("mysql2");
+const db = require("./db.js");
 
 const app = express();
 
@@ -10,10 +10,10 @@ app.use(express.json());
 app.use(cors());
 
 const db = mysql.createConnection({
-  host: "localhost",
-  password: "8008319427",
+  host: "gateway01.ap-southeast-1.prod.aws.tidbcloud.com",
+  password: "UB1v2FIKeHac0UM9",
   database: "to-do-list-app",
-  user: "root",
+  user: "3tRBUZPYUbdgoxv.root",
 });
 
 db.connect((err) => {
