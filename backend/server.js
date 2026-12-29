@@ -32,19 +32,17 @@ app.post("/to-do-list-data", async (req, res) => {
 
 // GET API - Retrieve tasks
 
-app.get("/to-do-list-data", (req, res) => {
-  console.log(req.body);
-
-  db.query("SELECT * FROM `to-do-list`", (err, data) => {
-    if (err) {
-      console.log("Error retrieving tasks:", err);
-      return res.status(500).send("Database error");
-    }
+app.get("/to-do-list-data", async (req, res) => {
+  try {
+    const [data] = await db.query("SELECT * FROM `to-do-list`");
 
     console.log("Tasks retrieved successfully");
 
     res.status(200).json(data);
-  });
+  } catch (err) {
+    console.log("Error retrieving tasks:", err);
+    res.status(500).send("Database error");
+  }
 });
 
 // Start server

@@ -5,7 +5,7 @@ node_modules/
 .env
 
 # SSL certificate
-
+ca.pem
 
 # Logs
 *.log
